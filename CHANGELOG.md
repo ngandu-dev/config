@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.0.4
+
+### Patch Changes
+
+- Raise the `yaml` minimum to 2.9.1 and update the locked dependency graph to resolve security advisories in Zod, Vite, Vitest, semver, and esbuild.
+
 ## 3.0.3
 
 ### Patch Changes
